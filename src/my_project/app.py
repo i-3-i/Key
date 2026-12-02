@@ -20,7 +20,7 @@ class KeyloggerApp:
     def __init__(self, root):
         self.root = root
         self.root.title("Keylogger Configuration")
-        self.root.geometry("550x500")
+        self.root.geometry("600x500")
         self.root.resizable(False, False)
 
         # Configure styles
